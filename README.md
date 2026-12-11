@@ -61,7 +61,7 @@ Publish the website in the LocalHost.
     <div class="container-fluid">
 
         <h2 class="text-center text-primary">
-            TIME TABLE - BHAVANA M
+            TIME TABLE - Magesh M
         </h2>
 
         <br>
@@ -213,7 +213,7 @@ Publish the website in the LocalHost.
     <!-- Footer -->
     <footer class="navbar-inverse text-center">
         <p class="text-center text-muted">
-            Designed by BHAVANA M | B.Tech Artificial Intelligence and Machine Learning
+            Designed by Magesh M | B.Tech Artificial Intelligence and Machine Learning
         </p>
     </footer>
 
@@ -222,8 +222,9 @@ Publish the website in the LocalHost.
 ```
 ## OUTPUT:
 
-<img width="1600" height="616" alt="WhatsApp Image 2026-12-11 at 9 52 10 AM" src="https://github.com/user-attachments/assets/d361dd83-02e5-422a-9f16-6db586909b22" />
-<img width="1600" height="844" alt="WhatsApp Image 2026-12-11 at 9 52 11 AM" src="https://github.com/user-attachments/assets/f3c5bdaa-1a3d-41b7-9820-930380f1d55d" />
+<img width="1280" height="491" alt="WhatsApp Image 2026-12-11 at 10 08 32 AM" src="https://github.com/user-attachments/assets/049d4514-f9b4-4a8f-8d88-1aee01ce4be5" />
+
+w<img width="1600" height="844" alt="WhatsApp Image 2026-12-11 at 9 52 11 AM" src="https://github.com/user-attachments/assets/521e6387-9b94-4d64-912c-2e6af08642b3" />
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
